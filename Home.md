@@ -1,7 +1,7 @@
 Requirements
 -----------
 
-- snippet management
+- snippet management / gist management?
 - template engine
 - secret management
 - completion
